@@ -1,14 +1,12 @@
 IMovement is an interface that implements a set of methods used to send movement commands to the drone. The methods used in the class can be see in the photo below.
 
-*photo placeholder*
+*class photo placeholder*
 
-The nine methods that the interface implements have been selected by observing various SDK documentations of different drone manufacturers such as DJI and Parrot. The images showing the methods and the links to their documentation can be seen bellow.
+The nine methods that the interface implements have been selected by observing various SDK documentations of different drone manufacturers such as DJI and Parrot. The links to their documentation can be seen bellow.
 
-*photo 1*
-link 1
+[DJI SDK Documentation](https://developer.dji.com/api-reference/android-api/Components/FlightController/DJIFlightController_DJIVirtualStickFlightControlData.html)
 
-*photo 2*
-link 2
+[Parrot SDK Documentation](https://developer.parrot.com/docs/refdoc-android/index.html)
 
 # Methods
 
@@ -16,39 +14,60 @@ In this sections each method will be explained in more detail.
 
 ## Basic movement
 
-This set of methods is used for basic movement in a 3D environment. The photo bellow shows the 3D coordiante system relative to a drone and its basic movements.
+This set of methods is used for basic movement in a 3D environment. The photo bellow shows the 3D coordinate system relative to a drone and its basic movements.
 
-![](https://github.com/foivz/pi21-lignjatov-kdragicev-tbakale/blob/documentation/Documentation/PrikupljanjePodatakaUMLKlasa.png)
+![](https://devusa.djicdn.com/images/flightController-concepts/altitude-7e757661b6.png)
 
 ### SetPitch
 
 SetPitch sets the drones angle on the y-axis for pitch, pitch can be easily explained as rotation needed for the drone to move forwards or backwards. Best shown in the animation bellow.
 
+![](https://devusa.djicdn.com/images/flightController-concepts/pitchAxisGif-29dd582530.gif)
+
 ### SetRoll
 
 SetRoll sets the drones angle of the x-axis for roll, roll can be easily explained as rotation needed for the drone to move left or right. Best shown in the animation bellow.
+
+![](https://devusa.djicdn.com/images/flightController-concepts/rollAxisGif-23ffa61b3d.gif)
 
 ### SetYaw
 
 SetYaw sets the drones angle of the z-axis for the yaw, yaw can be easily explained as the rotation needed to change the drones heading. Best shown in the animation bellow.
 
+![](https://devusa.djicdn.com/images/flightController-concepts/yawAxisGif-4edf7082d0.gif)
+
 ### SetThrottle
 
 SetThrottle sets the drones thrust from the propulsion system, or to put it simply, its relative elevation. Relative elevation is elevation in meters relative to the drones take off position, that position is considered 0. Best shown in the animation bellow.
+
+![](https://devusa.djicdn.com/images/flightController-concepts/throttle-8473e3dd5b.gif)
 
 ## Complex movement
 
 This set of methods is used for more complex movements that are mostly a combination of basic movements.
 
 ### TakeOff
+
+TakeOff turns on the drones engines and elevates it to a relative height of 1.6 meters, the drone then hovers in place.
+
 ### Land
+
+Land lowers the drones elevation until lands, turning off the motors when the drone stops flying.
+
 ### ReturnHome
+
+ReturnHome returns the drone to its lift off location, finding the safest and shortest rout to it, landing the drone and turning off the motors.
 
 ## Motor controls
 
 This set of methods is used for controlling the motors of the drone.
 
 ### TurnEngineOn
+
+Turns on the drones engines and starts the propellers rotation.
+
 ### TurnEngineOff
+
+Turns off the drones engines and stops the propellers rotation.
 
 
