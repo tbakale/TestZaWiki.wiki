@@ -16,7 +16,9 @@ In this sections each method will be explained in more detail.
 
 ## Basic movement
 
-This set of methods is used for basic movement in a 3D environment.
+This set of methods is used for basic movement in a 3D environment. The photo bellow shows the 3D coordiante system relative to a drone and its basic movements.
+
+![](https://github.com/foivz/pi21-lignjatov-kdragicev-tbakale/blob/documentation/Documentation/PrikupljanjePodatakaUMLKlasa.png)
 
 ### SetPitch
 
