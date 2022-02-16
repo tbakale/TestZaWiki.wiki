@@ -19,6 +19,9 @@ In this sections each method will be explained in more detail.
 This set of methods is used for basic movement in a 3D environment.
 
 ### SetPitch
+
+SetPitch sets the drones angle on the y-axis for pitch. best shown in the animation bellow.
+
 ### SetYaw
 ### SetRoll
 ### SetThrottle
