@@ -20,11 +20,19 @@ This set of methods is used for basic movement in a 3D environment.
 
 ### SetPitch
 
-SetPitch sets the drones angle on the y-axis for pitch. best shown in the animation bellow.
+SetPitch sets the drones angle on the y-axis for pitch, pitch can be easily explained as rotation needed for the drone to move forwards or backwards. Best shown in the animation bellow.
+
+### SetRoll
+
+SetRoll sets the drones angle of the x-axis for roll, roll can be easily explained as rotation needed for the drone to move left or right. Best shown in the animation bellow.
 
 ### SetYaw
-### SetRoll
+
+SetYaw sets the drones angle of the z-axis for the yaw, yaw can be easily explained as the rotation needed to change the drones heading. Best shown in the animation bellow.
+
 ### SetThrottle
+
+SetThrottle sets the drones thrust from the propulsion system, or to put it simply, its relative elevation. Relative elevation is elevation in meters relative to the drones take off position, that position is considered 0. Best shown in the animation bellow.
 
 ## Complex movement
 
